@@ -10,6 +10,15 @@
     }
 
     #hero {
+      --hero-gap: 1rem;
+      display: grid;
+      grid-template-areas:
+        "heading video"
+        "copy    video";
+      grid-template-columns: minmax(0, 1fr) minmax(0, min(50%, 500px));
+      grid-template-rows: auto 1fr;
+      gap: var(--hero-gap) 2rem;
+      align-items: start;
       padding: 2rem;
     }
 
@@ -17,29 +26,80 @@
       padding: 0 2rem 2rem;
     }
 
-    .hero-title {
+    #hero > .hero-text {
+      grid-area: copy;
+      display: grid;
+      gap: var(--hero-gap);
+    }
+
+    .hero-supporting {
+      margin: 0;
+    }
+
+    #hero > .hero-image {
+      grid-area: video;
+    }
+
+    #hero .hero-image {
+      min-width: 0;
+    }
+
+    #hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem 1rem;
+    }
+
+    .home-close {
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 3px solid #111018;
+      text-align: center;
+    }
+
+    .home-close h2 {
+      margin: 0 0 0.5rem;
+    }
+
+    .home-close p {
       margin: 0 0 1rem;
+    }
+
+    .home-close__actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem 1.25rem;
+    }
+
+    .hero-heading {
+      grid-area: heading;
+      display: grid;
+      gap: 0.375rem;
+      margin: 0;
+    }
+
+    .hero-title,
+    .hero-subtitle,
+    .projects-caption {
+      margin: 0;
       font-family: 'Open Sans', Arial, sans-serif;
-      font-size: clamp(2rem, 3.3vw, 3rem);
       font-weight: 600;
-      line-height: 1.1;
+      line-height: 1.15;
       letter-spacing: -0.012em;
+      text-wrap: balance;
     }
 
-    .hero-title__line {
-      display: block;
+    .hero-title {
+      font-size: clamp(1.75rem, 3vw, 2.25rem);
     }
 
-    .hero-title__accent {
-      color: #5a2ca0;
-      font-style: italic;
-      font-weight: 700;
+    .hero-subtitle {
+      font-size: 1.5rem;
+      font-weight: 400;
     }
-
-    .hero-note {
-        font-size: 0.9rem;
-        font-weight: 700;
-      }
 
     .hero-video-wrapper {
       position: relative;
@@ -66,29 +126,8 @@
 
     /* Comic-page project grid: three standard panels and one full-width feature. */
     .projects-caption {
-      font-style: italic;
-      text-transform: uppercase;
-      position: relative;
-      z-index: 2;
-      display: table;
-      max-width: calc(100% - 1.5rem);
-      margin: 0 0 -4px 0;
-      top: 5px;
-      padding: 0.65rem 1rem;
-      border: 3px solid #111018;
-      background: #ffd089;
-      color: #111018;
-      font-family: "Barlow Condensed", sans-serif;
-      font-size: clamp(1.2rem, 2vw, 1.5rem);
-      font-weight: 600;
-      line-height: 1.15;
-      box-sizing: border-box;
-    }
-
-    .projects-caption span {
-      color: #5a2ca0;
-      font-weight: 700;
-      font-style: italic;
+      margin-block: 1rem;
+      font-size: 1.5rem;
     }
 
     .projects-grid {
@@ -99,21 +138,30 @@
       width: 100%;
     }
 
-    .project-story-card {
+    .panel-frame {
       --panel-ink: #111018;
+      border: 4px solid var(--panel-ink);
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    .hero-video-link,
+    .hero-video-link img {
+      display: block;
+    }
+
+    .project-story-card {
       --panel-paper: #fff9ea;
       position: relative;
       isolation: isolate;
       display: grid;
-      align-items: end;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto 1fr auto;
       min-width: 0;
       width: 100%;
-      overflow: hidden;
       min-height: clamp(340px, 34vw, 460px);
-      border: 4px solid var(--panel-ink);
       background: var(--panel-paper);
       color: var(--panel-ink);
-      box-sizing: border-box;
       text-decoration: none;
       transition: transform 180ms ease;
     }
@@ -129,12 +177,13 @@
       text-decoration: none;
     }
 
-    .project-story-card:focus-visible {
+    .panel-frame:focus-visible {
       outline: 4px solid #5a2ca0;
       outline-offset: 5px;
     }
 
     .project-story-card__art {
+      grid-area: 2 / 1 / 4 / 2;
       position: absolute;
       inset: 0;
       display: block;
@@ -157,12 +206,15 @@
     }
 
     .project-story-card__copy {
+      --caption-padding: clamp(0.85rem, 1.8vw, 1.2rem);
+      min-block-size: calc(var(--caption-text-height, 0px) + 2 * var(--caption-padding) + 3px);
+      grid-area: 3 / 1;
       display: flex;
       flex-direction: column;
       gap: 0.4rem;
       width: 100%;
       margin: 0;
-      padding: clamp(0.85rem, 1.8vw, 1.2rem);
+      padding: var(--caption-padding);
       border: 0;
       border-top: 3px solid var(--panel-ink);
       background: rgba(255, 249, 234, 0.94);
@@ -180,6 +232,11 @@
     }
 
     .project-story-card__title {
+      grid-area: 1 / 1;
+      padding: 0.45rem clamp(0.85rem, 1.8vw, 1.2rem);
+      border-bottom: 3px solid var(--panel-ink);
+      background: var(--panel-paper);
+      white-space: nowrap;
       font-family: "Barlow Condensed", sans-serif;
       font-size: clamp(1.25rem, 1.8vw, 1.6rem);
       font-weight: 900;
@@ -210,6 +267,11 @@
       --panel-paper: #fff4d5;
     }
 
+    .project-story-card--afi .project-story-card__title {
+      background: #1b74ae;
+      color: #fff;
+    }
+
     .project-story-card--afi .project-story-card__art {
       object-position: left top;
       background-color: #fff4d5;
@@ -224,6 +286,11 @@
 
     .project-story-card--cgi {
       --panel-paper: #f3ead4;
+    }
+
+    .project-story-card--cgi .project-story-card__title {
+      background: #d7283f;
+      color: #fff;
     }
 
     .project-story-card--cgi .project-story-card__art {
@@ -244,6 +311,11 @@
       grid-column: 1 / -1;
       min-height: 500px;
       --panel-paper: #fff0cd;
+    }
+
+    .project-story-card--smc .project-story-card__title {
+      background: #823533;
+      color: #f6e7c7;
     }
 
     .project-story-card--smc .project-story-card__art {
@@ -299,6 +371,14 @@
       }
     }
 
+    @media (max-width: 768px) {
+      #hero {
+        grid-template-areas: "heading" "video" "copy";
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+      }
+    }
+
     @media (max-width: 600px) {
       .hero {
         max-width: 100%;
@@ -313,10 +393,6 @@
         padding: 0 1rem 1rem;
       }
 
-      .hero-title {
-        font-size: clamp(1.8rem, 7vw, 2.5rem);
-      }
-      
       .hero-video-wrapper {
         width: 100%;
         aspect-ratio: 16 / 9;

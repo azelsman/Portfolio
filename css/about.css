@@ -345,7 +345,7 @@
   position: relative;
   flex: 0 0 auto;
   background-color: #d8ff20;
-  border-radius: 50px;
+  border-radius: 0;
   min-width: fit-content;
   white-space: nowrap;
   transition: transform 0.2s ease;
@@ -508,7 +508,7 @@
   position: relative;
   flex: 0 0 auto;
   background-color: #d8ff20;
-  border-radius: 50px;
+  border-radius: 0;
   min-width: fit-content;
   white-space: nowrap;
   transition: transform 0.2s ease;

@@ -240,6 +240,56 @@
   .challenge-intro > div:not(.challenge-video-placeholder) { grid-column: 1; grid-row: 2; }
 }
 
+.vision-case > section:not(.card-container, .content-invitation) {
+  padding-block: 1rem;
+}
+
+#artizent-ai-experience {
+  padding: 2rem 0;
+}
+
+#artizent-ai-experience .challenge-video-placeholder {
+  display: block;
+  padding: 0;
+  background: none;
+}
+
+#artizent-ai-experience .challenge-video-placeholder img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 760px) {
+  #artizent-ai-experience .challenge-intro > div {
+    grid-row: 1;
+  }
+
+  #artizent-ai-experience .challenge-video-placeholder {
+    grid-row: 2;
+  }
+}
+
+.artizent-product-views {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding: 0;
+}
+
+.artizent-product-views .card {
+  max-width: none;
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .artizent-product-views {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /* Extra separation for the CGI Challenge layout. */
 #cgi-challenge { padding-bottom: 20px; }
 

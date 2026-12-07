@@ -14,12 +14,23 @@ function loadSection(url, elementId, errorMsg, callback) {
 }
 
 // Load reusable components
-loadSection('header.html?v=20261026-2', 'header', '<div class="error">Header failed to load.</div>');
+loadSection('header.html?v=20261202-1', 'header', '<div class="error">Header failed to load.</div>');
 loadSection('footer.html?v=20261026-2', 'footer', '<div class="error">Footer failed to load.</div>');
+// Keep homepage captions aligned even when cards span different grid rows.
+const projectsGrid = document.querySelector('.projects-grid');
+if (projectsGrid) {
+  const captions = [...projectsGrid.querySelectorAll('.project-story-card__message')];
+  const captionObserver = new ResizeObserver(() => {
+    const tallest = Math.max(...captions.map(caption => caption.getBoundingClientRect().height));
+    projectsGrid.style.setProperty('--caption-text-height', `${tallest}px`);
+  });
+  captions.forEach(caption => captionObserver.observe(caption));
+}
+
 // Shared invitation layout; each page supplies its own copy and destination.
 const invitationSlots = document.querySelectorAll('[data-cta], section#cta');
 if (invitationSlots.length) {
-  fetch('primary-cta.html?v=20261017-2')
+  fetch('primary-cta.html?v=20261202-1')
     .then(response => {
       if (!response.ok) throw new Error('CTA template failed to load');
       return response.text();
@@ -49,7 +60,7 @@ if (invitationSlots.length) {
       const link = document.createElement('a');
       link.href = slot.dataset.ctaHref || 'contact.html';
       link.className = 'cta-button';
-      link.textContent = slot.dataset.ctaLabel || 'Schedule a conversation';
+      link.textContent = slot.dataset.ctaLabel || 'Schedule a call';
       slot.replaceChildren(link);
     }));
 }

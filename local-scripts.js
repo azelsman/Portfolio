@@ -119,6 +119,7 @@ document.addEventListener("DOMContentLoaded", function() {
 // <a href="#" class="media-trigger" data-type="youtube" data-video="https://www.youtube.com/embed/VIDEO_ID">Open YouTube</a>
 // ------------------------------------------------------------
 document.addEventListener('DOMContentLoaded', function() {
+  let mediaOpener;
   function createMediaModal() {
     if (document.getElementById('mediaModal')) return;
 
@@ -180,8 +181,11 @@ document.addEventListener('DOMContentLoaded', function() {
       embed.className = 'embed-responsive';
 
       const iframe = document.createElement('iframe');
-      const sep = src.includes('?') ? '&' : '?';
-      iframe.src = `${src}${sep}autoplay=1&rel=0`;
+      const playerUrl = new URL(src, document.baseURI);
+      playerUrl.searchParams.set('autoplay', '1');
+      playerUrl.searchParams.set('rel', '0');
+      iframe.src = playerUrl.href;
+      iframe.title = alt || 'YouTube video';
       iframe.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture');
       iframe.setAttribute('allowfullscreen', '');
       iframe.setAttribute('loading', 'lazy');
@@ -308,6 +312,8 @@ document.addEventListener('DOMContentLoaded', function() {
     modal.classList.remove('active');
     modal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = 'auto';
+    mediaOpener?.focus({ preventScroll: true });
+    mediaOpener = null;
   }
 
   // Initialize triggers
@@ -344,6 +350,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const modalEl = document.getElementById('mediaModal');
         if (modalEl) modalEl._currentAspect = aspect || (16/9);
         if (!src) return;
+        mediaOpener = this;
         openMediaModal({ type, src, aspect, title, description, proof, descriptionLabel, proofLabel, alt });
       });
     });

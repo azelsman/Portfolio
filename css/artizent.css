@@ -248,13 +248,13 @@
   padding: 2rem 0;
 }
 
-:is(#artizent-ai-experience, #afi-challenge, #cgi-challenge) .challenge-video-placeholder {
+:is(#artizent-ai-experience, #afi-challenge, #cgi-challenge, #smc-challenge) .challenge-video-placeholder {
   display: block;
   padding: 0;
   background: none;
 }
 
-:is(#artizent-ai-experience, #afi-challenge, #cgi-challenge) .challenge-video-placeholder img {
+:is(#artizent-ai-experience, #afi-challenge, #cgi-challenge, #smc-challenge) .challenge-video-placeholder img {
   display: block;
   width: 100%;
   height: 100%;
@@ -262,11 +262,11 @@
 }
 
 @media (max-width: 760px) {
-  :is(#artizent-ai-experience, #afi-challenge, #cgi-challenge) .challenge-intro > div {
+  :is(#artizent-ai-experience, #afi-challenge, #cgi-challenge, #smc-challenge) .challenge-intro > div {
     grid-row: 1;
   }
 
-  :is(#artizent-ai-experience, #afi-challenge, #cgi-challenge) .challenge-video-placeholder {
+  :is(#artizent-ai-experience, #afi-challenge, #cgi-challenge, #smc-challenge) .challenge-video-placeholder {
     grid-row: 2;
   }
 }
@@ -286,11 +286,11 @@
 }
 
 
-:is(#afi-challenge, #cgi-challenge) {
+:is(#afi-challenge, #cgi-challenge, #smc-challenge) {
   scroll-margin-top: 7rem;
 }
 
-:is(#afi-challenge, #cgi-challenge) .challenge-intro {
+:is(#afi-challenge, #cgi-challenge, #smc-challenge) .challenge-intro {
   align-items: center;
   margin-bottom: 1.5rem;
 }

@@ -3,45 +3,55 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Let’s Talk | Allan Zelsman</title>
-  <meta name="description" content="Discuss your product transformation opportunity with Allan Zelsman: competitive direction, differentiated experiences, and organizational capability in the age of AI." />
-  <link rel="stylesheet" href="css/global.css?v=20261202-2" />
-    <script src="local-scripts.js?v=20261026-2" defer></script>
+  <title>Hop on a quick call | Allan Zelsman</title>
+  <meta name="description" content="Hop on a quick call with Allan Zelsman. Bring one question about a role, a project or a customer problem. Start with ten minutes." />
+  <link rel="stylesheet" href="css/global.css?v=20261229-2" />
+  <link rel="stylesheet" href="css/contact.css?v=20261229-2" />
+  <script src="local-scripts.js?v=20261229-2" defer></script>
 </head>
 <body>
 <main id="main-container" class="container" role="main" tabindex="-1">
     <header id="header" role="banner">
     </header>
 
-
-
-
     <div class="hero bordered">
       <img src="img/contact-hero.jpg" alt="Playful comic-style telephone with Ring Ring speech bubbles" />
     </div>
 
-    <section class="content-container" aria-labelledby="contact-title">
-      <h1 id="contact-title" class="with-subtitle">Let’s talk about what needs to change.</h1>
-      <p class="subtitle">Turn AI speed into market advantage.</p>
-      <p>I work with enterprise product and technology leaders on product and experience transformation—connecting competitive ambition, customer understanding, and the organization’s ability to deliver.</p>
-      <p>You may see an opportunity to differentiate your product, need a clearer direction for AI investment, or have an initiative that isn’t delivering the progress you expected. Bring the opportunity or challenge you’re facing.</p>
-      <p>We’ll discuss what customers need to choose you, the decisions ahead, and whether my experience fits the responsibility. That could mean establishing product and experience direction, aligning teams around an initiative, or shaping the working practices needed to carry it forward.</p>
-
-      <section class="padding-top-large" aria-labelledby="conversation-title">
-        <h2 id="conversation-title">Book an introductory conversation.</h2>
-        <p>A 10-minute introductory conversation to understand the situation and explore fit. No presentation needed—just a real initiative or opportunity to discuss.</p>
-        <div class="calendly-inline-widget"
-          data-url="https://calendly.com/allan-zelsman/quick-call-with-allan"
-          style="min-width:280px;height:700px;"></div>
-        <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
-      </section>
-
-      <p>Prefer email or LinkedIn?
-        <a href="mailto:allan.zelsman@gmail.com?subject=AI%20product%20transformation%20conversation">Email me</a>
-        &nbsp;|&nbsp;
-        <a href="https://www.linkedin.com/in/allanzelsman/" target="_blank" rel="noopener noreferrer">Message me on LinkedIn</a>
-      </p>
+    <section class="quick-call" aria-labelledby="contact-title">
+      <div>
+        <h1 id="contact-title">Hop on a quick call</h1>
+        <p>What do you need someone to lead? Bring one question about the role or a challenge your team is facing.</p>
+        <div class="booking-link">
+          <a class="cta-button" href="https://calendly.com/allan-zelsman/quick-call-with-allan" aria-describedby="booking-note">Choose a 10-minute slot <span aria-hidden="true">→</span></a>
+          <small id="booking-note">Opens Calendly. I’ll call the number you provide.</small>
+        </div>
+      </div>
+      <div class="booking-calendar"></div>
+      <div class="direct-invite">
+        <h2>Prefer to send an invite?</h2>
+        <p>Use your own calendar or send me a few times that work for you.</p>
+        <a href="mailto:allan.zelsman@gmail.com?subject=Quick%20call">allan.zelsman@gmail.com</a>
+        <a href="https://www.linkedin.com/in/allanzelsman/" target="_blank" rel="noopener noreferrer">Message me on LinkedIn ↗</a>
+      </div>
     </section>
+    <script>
+      const desktop = matchMedia('(min-width: 811px)');
+      const calendar = document.querySelector('.booking-calendar');
+      function loadCalendar() {
+        if (!desktop.matches || calendar.querySelector('iframe')) return;
+        const url = new URL(document.querySelector('.booking-link a').href);
+        url.searchParams.set('embed_domain', location.hostname);
+        url.searchParams.set('embed_type', 'Inline');
+        url.searchParams.set('hide_event_type_details', '1');
+        const frame = document.createElement('iframe');
+        frame.title = 'Choose a time for a ten-minute phone call with Allan';
+        frame.src = url.href;
+        calendar.append(frame);
+      }
+      loadCalendar();
+      desktop.addEventListener('change', loadCalendar);
+    </script>
 
     <footer id="footer" role="contentinfo">
     </footer>

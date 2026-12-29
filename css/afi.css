@@ -1,10 +1,10 @@
-.afi-story-placeholders {
+.afi-story {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.25rem;
   margin: 2rem 0;
 }
-.afi-story-placeholders .card {
+.afi-story .card {
   display: flex;
   flex-direction: column;
   width: auto;
@@ -28,7 +28,7 @@
   line-height: 1.1;
 }
 .afi-story-placeholder span, .afi-story-placeholder small { font-size: 0.85rem; }
-.afi-story-placeholders .media-trigger {
+.afi-story .media-trigger {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -36,7 +36,7 @@
   border-bottom: 3px solid #111018;
 }
 
-.afi-story-placeholders .afi-story-image {
+.afi-story .afi-story-image {
   display: block;
   width: 100%;
   height: 100%;
@@ -46,9 +46,51 @@
 .afi-story-placeholder--fragmented { background: #f2c3dc; }
 .afi-story-placeholder--shared { background: #bceef1; }
 .afi-story-placeholder--coherent { background: #ffd089; }
-.afi-story-placeholders .card-content { flex: 1; background: #fff9ea; }
+.afi-story .card-content {
+  flex: 1;
+  padding: 18px 20px;
+  text-align: left;
+  color: #17131e;
+  background: #fff9ea;
+}
+.afi-story .card-content h2 {
+  font-size: 22px;
+  line-height: 1.15;
+  margin: 0 0 8px;
+  color: #17131e;
+}
+.afi-story .card-content p {
+  font-size: 17px;
+  line-height: 1.4;
+  margin: 0;
+  color: #17131e;
+}
+.afi-story .card:nth-child(2) .card-content { background: #ffdf79; }
 @media (max-width: 700px) {
-  .afi-story-placeholders { grid-template-columns: 1fr; }
+  .afi-story {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin: 22px 0 28px;
+  }
+  .afi-story .card {
+    display: grid;
+    grid-template-columns: 26% 74%;
+    border-width: 2px;
+  }
+  .afi-story .media-trigger {
+    position: relative;
+    height: 100%;
+    aspect-ratio: auto;
+    border: 0;
+    border-right: 2px solid #17131e;
+    box-sizing: border-box;
+  }
+  .afi-story .media-trigger img { position: absolute; inset: 0; }
+  .afi-story .card:first-child img { object-position: 20% center; }
+  .afi-story .card:nth-child(2) img { object-position: 24% center; }
+  .afi-story .card-content { padding: 13px; }
+  .afi-story .card-content h2 { font-size: 20px; }
+  .afi-story .card-content p { font-size: 16px; line-height: 1.36; }
   .afi-story-placeholder { aspect-ratio: 16 / 9; }
 }
 
@@ -195,4 +237,3 @@
     border-left: 0;
   }
 }
-

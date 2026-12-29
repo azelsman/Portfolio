@@ -5,85 +5,65 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Allan Zelsman | Product Transformation Leader</title>
   <meta name="description" content="Allan Zelsman leads product strategy and AI transformation, shaping product vision to win and keep customers." />
-  <link rel="stylesheet" href="css/global.css?v=20261202-2" />
+  <link rel="stylesheet" href="css/global.css?v=20261229-2" />
   <link rel="stylesheet" href="css/index.css?v=20261202-24" />
-    <script src="local-scripts.js?v=20261202-2" defer></script>
+  <link rel="stylesheet" href="css/home-refresh.css?v=20261229-2" />
+    <script src="local-scripts.js?v=20261229-2" defer></script>
 </head>
-<body>
+<body class="home-refresh">
 <main id="main-container" class="container" role="main" tabindex="-1">
-    <header id="header" role="banner">
-    </header>
+    <div id="header"></div>
 
     <!-- Main content section -->
     <section class="content" aria-label="Main Content">
-          <section id="hero" class="content-container">
-            <hgroup class="hero-heading">
-              <h1 class="hero-title">Strategy &amp; AI Transformation</h1>
-              <p class="hero-subtitle">Product Vision That Wins and Keeps Customers</p>
-            </hgroup>
-            <div class="hero-image">
-              <a href="https://youtu.be/ndWDMUBVjuc" style="position:relative" class="panel-frame hero-video-link media-trigger" data-type="youtube" data-video="https://www.youtube.com/embed/ndWDMUBVjuc?modestbranding=1&rel=0&showinfo=0" data-aspect="16:9" aria-label="Play Allan’s introduction video">
-                <img class="hero-image" src="img/AZ-Home-V3-thumb.jpg" alt="Allan Zelsman — watch his introduction" />
-                <svg aria-hidden="true" viewBox="0 0 80 80" style="position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);width:13%;pointer-events:none"><circle cx="40" cy="40" r="38" fill="#100c1c" fill-opacity=".84" stroke="white" stroke-width="2"/><path fill="white" d="M32 22L60 40L32 58Z"/></svg>
-              </a>
-            </div>
-            <div class="hero-text">
-              <p class="hero-supporting">
-                AI can get your roadmap to market faster. Will what you build give customers a reason to choose you and stay? Find out what customers value before you commit to building it.
-              </p>
-              <section id="hero-cta" aria-label="Schedule a call">
-                <a href="https://calendly.com/allan-zelsman/quick-call-with-allan" class="cta-button">Schedule a call</a>
-              </section>
-            </div>
+      <section id="hero" class="intro-hero" aria-labelledby="intro-title">
+        <h1 id="intro-title"><img src="img/home-graffiti-introduction.jpg" width="3840" height="1705" fetchpriority="high" alt="Product vision that wins and keeps customers."></h1>
+        <div class="intro-hero__panel">
+          <p>When your team can build faster than ever, <span>how do you know what’s worth building?</span></p>
+          <div class="intro-hero__actions">
+            <a id="perspective-video" class="intro-hero__video media-trigger" href="https://www.youtube.com/watch?v=ndWDMUBVjuc" data-type="youtube" data-video="https://www.youtube.com/embed/ndWDMUBVjuc?modestbranding=1&amp;rel=0&amp;showinfo=0" data-aspect="16:9" aria-label="Hear my take — play Allan’s 49-second introduction">
+              <img src="img/meet-allan-avatar.png?v=2" alt="" width="216" height="192">
+              <span aria-hidden="true">▶</span> Hear my take<span class="intro-hero__duration">0:49</span>
+            </a>
+            <a class="cta-button" href="contact.html">Hop on a quick call</a>
+          </div>
+        </div>
+      </section>
 
-            <!-- <div class="hero">
-              <div class="hero-video-wrapper">
-              <iframe 
-                  src="https://www.youtube.com/embed/ndWDMUBVjuc?modestbranding=1&rel=0&showinfo=0"
-                  title="Allan Zelsman's Portfolio" 
-                  frameborder="0" 
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                  referrerpolicy="strict-origin-when-cross-origin" 
-                  allowfullscreen>
-              </iframe>
-              </div>
-            </div> -->
-          </section>
-          
         <div id="content-container">
             
             <h2 id="selected-work" class="projects-caption">Case Studies</h2>
             <div class="projects-grid">
-                <a class="panel-frame project-story-card project-story-card--artizent" href="artizent.html" aria-label="Read the Artizent and Insurity case study">
-                  <span class="project-story-card__title">Vision</span>
+                <a class="panel-frame project-story-card project-story-card--artizent" href="artizent.html" aria-labelledby="artizent-title artizent-question">
+                  <span class="project-story-card__copy">
+                    <span id="artizent-title" class="project-story-card__title">Vision</span>
+                    <strong id="artizent-question" class="project-story-card__question">What happens when development moves faster than product decisions?</strong>
+                  </span>
                   <img class="project-story-card__art" src="img/Artizent-card.jpg" alt="Allan directs a team completing an unfinished passenger jet while it is already flying" />
-                  <span class="project-story-card__copy">
-                    <span class="project-story-card__message">Established shared product direction and decision practices across five delivery pods, keeping AI-assisted work connected to the intended product.</span>
-                  </span>
                 </a>
 
-                <a class="panel-frame project-story-card project-story-card--afi" href="afi.html" aria-label="Read the American Family Insurance case study">
-                  <span class="project-story-card__title">Journey</span>
+                <a class="panel-frame project-story-card project-story-card--afi" href="afi.html" aria-labelledby="afi-title afi-question">
+                  <span class="project-story-card__copy">
+                    <span id="afi-title" class="project-story-card__title">Journey</span>
+                    <strong id="afi-question" class="project-story-card__question">Are your customers following the path you designed?</strong>
+                  </span>
                   <img class="project-story-card__art" src="img/AFI-card.jpg" alt="Allan studies a map from behind while competing customer journeys point in many directions and converge toward one path" />
-                  <span class="project-story-card__copy">
-                    <span class="project-story-card__message">Brought teams around one customer journey. American Family ranked highest for digital shopping in J.D. Power’s 2023 study during my tenure.</span>
-                  </span>
                 </a>
 
-                <a class="panel-frame project-story-card project-story-card--cgi" href="cgi.html" aria-label="Read the CGI Momentum case study">
-                  <span class="project-story-card__title">Modernization</span>
-                  <img class="project-story-card__art" src="img/CGI-card.jpg" alt="Allan examines layers of interconnected legacy machinery operating beneath an institutional archive" />
+                <a class="panel-frame project-story-card project-story-card--cgi" href="cgi.html" aria-labelledby="cgi-title cgi-question">
                   <span class="project-story-card__copy">
-                    <span class="project-story-card__message">Directed modernization around operational continuity and customer needs, with usability studies showing greater independence for less-experienced associates.</span>
+                    <span id="cgi-title" class="project-story-card__title">Modernization</span>
+                    <strong id="cgi-question" class="project-story-card__question">How do you change a system your customers can’t work without?</strong>
                   </span>
+                  <img class="project-story-card__art" src="img/CGI-card-dinosaur.jpg" alt="Allan brushes dirt from a fossilized dinosaur skeleton embedded in a rock he holds at a desert dig" />
                 </a>
 
-                <a class="panel-frame project-story-card project-story-card--smc" href="smc.html" aria-label="Read the Santa's Magic Call case study">
-                  <span class="project-story-card__title">Launch</span>
+                <a class="panel-frame project-story-card project-story-card--smc" href="smc.html" aria-labelledby="smc-title smc-question">
+                  <span class="project-story-card__copy">
+                    <span id="smc-title" class="project-story-card__title">Launch</span>
+                    <strong id="smc-question" class="project-story-card__question">How do you keep Santa in character without promising YOUR child a Ferrari?</strong>
+                  </span>
                   <img class="project-story-card__art" src="img/Santa-card.jpg" alt="Santa launches over the North Pole village in his sleigh, trailing an explosive ribbon of manga-inspired snow" />
-                  <span class="project-story-card__copy">
-                    <span class="project-story-card__message">Took a voice-AI concept to a live, purchasable product in about a month, shaping the customer experience, safeguards, and business model.</span>
-                  </span>
                 </a>
             </div>
 
@@ -111,17 +91,16 @@
             -->
             <section class="home-close" aria-labelledby="home-close-title">
               <h2 id="home-close-title">Have a role or initiative in mind?</h2>
-              <p>Share what you need someone to lead. We’ll use the first call to see if there’s a fit.</p>
+              <p>Tell me about the role or what you’re working on.</p>
               <div class="home-close__actions">
-                <a href="https://calendly.com/allan-zelsman/quick-call-with-allan" class="cta-button">Schedule a call</a>
+                <a href="contact.html" class="cta-button">Hop on a quick call</a>
                 <a href="mailto:allan.zelsman@gmail.com?subject=Role%20or%20project%20inquiry">Email me</a>
               </div>
             </section>
         </div>
     </section>
 
-    <footer id="footer" role="contentinfo">
-    </footer>
+    <div id="footer"></div>
 </main>
 </body>
 </html>

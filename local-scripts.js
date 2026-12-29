@@ -1,6 +1,7 @@
 // Load header, content, and footer from separate files
 function loadSection(url, elementId, errorMsg, callback) {
-  if (!document.getElementById(elementId)) return;
+  const section = document.getElementById(elementId);
+  if (!section || section.hasAttribute('data-static')) return;
   fetch(url)
     .then(r => {
       if (!r.ok) throw new Error(`Failed to load ${url}`);
@@ -30,7 +31,7 @@ if (projectsGrid) {
 // Shared invitation layout; each page supplies its own copy and destination.
 const invitationSlots = document.querySelectorAll('[data-cta], section#cta');
 if (invitationSlots.length) {
-  fetch('primary-cta.html?v=20261202-1')
+  fetch('primary-cta.html?v=20261229-2')
     .then(response => {
       if (!response.ok) throw new Error('CTA template failed to load');
       return response.text();
@@ -60,7 +61,7 @@ if (invitationSlots.length) {
       const link = document.createElement('a');
       link.href = slot.dataset.ctaHref || 'contact.html';
       link.className = 'cta-button';
-      link.textContent = slot.dataset.ctaLabel || 'Schedule a call';
+      link.textContent = slot.dataset.ctaLabel || 'Hop on a quick call';
       slot.replaceChildren(link);
     }));
 }

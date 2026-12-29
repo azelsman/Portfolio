@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Artizent | AI-Enabled Product Transformation</title>
   <meta name="description" content="How Allan Zelsman established shared product and experience foundations across five delivery pods for an AI-first insurance platform in active development." />
-  <link rel="stylesheet" href="css/global.css?v=20261202-2" />
-  <link rel="stylesheet" href="css/artizent.css?v=20261202-6" />
-  <script src="local-scripts.js?v=20261202-3" defer></script>
+  <link rel="stylesheet" href="css/global.css?v=20261229-2" />
+  <link rel="stylesheet" href="css/afi.css?v=20261229-2" />
+  <link rel="stylesheet" href="css/artizent.css?v=20261229-2" />
+  <script src="local-scripts.js?v=20261229-2" defer></script>
   <script src="artizent-scripts.js?v=20260928-2" defer></script>
 </head>
 <body>
@@ -20,17 +21,53 @@
 
   <section class="content-container" aria-label="Main Content">
     <article class="vision-case" aria-label="Artizent and Insurity case study">
-      <h1 class="with-subtitle">Insurance experts needed to launch products without relying on IT for every decision.</h1>
-      <p class="subtitle">To help insurance experts configure products with AI while keeping control of key decisions, I owned the experience vision across delivery pods and helped establish the shared product foundations for agentic code generation.</p>
+      <div class="case-opening">
+        <h1 class="with-subtitle">What happens when development moves faster than product decisions?</h1>
+        <a href="https://www.youtube.com/watch?v=FEzeG3PjiR4" class="media-trigger case-video has-play-art" data-type="youtube" data-video="https://www.youtube.com/embed/FEzeG3PjiR4?rel=0" data-aspect="16:9" aria-label="Play the Artizent case-study video">
+          <img src="img/artizent-vid-thumb.jpg?v=20261229-2" width="1200" height="675" decoding="async" alt="Some Assembly Required — Artizent case-study video on product vision and AI-assisted delivery" />
+          <span class="video-duration">1:14</span>
+        </a>
+        <p class="subtitle">To help insurance experts configure products with AI while keeping control of key decisions, I owned the experience vision across delivery pods and helped establish the shared product foundations for agentic code generation.</p>
 
-      <section class="mandate" aria-labelledby="artizent-at-a-glance-title">
-        <h2 id="artizent-at-a-glance-title">At a Glance</h2>
-        <div class="chip-row" role="list">
-          <span class="chip" role="listitem">AI-enabled product transformation</span>
-          <span class="chip" role="listitem">Led a 9-person UX/UI team</span>
-          <span class="chip" role="listitem">Shared foundations in use across five pods</span>
-          <span class="chip" role="listitem">About 40 specifications used the shared foundations</span>
-          <span class="chip" role="listitem">Final design approval</span>
+        <section class="mandate" aria-labelledby="artizent-at-a-glance-title">
+          <h2 id="artizent-at-a-glance-title">At a Glance</h2>
+          <div class="chip-row" role="list">
+            <span class="chip" role="listitem">AI-enabled product transformation</span>
+            <span class="chip" role="listitem">Led a 9-person UX/UI team</span>
+            <span class="chip" role="listitem">Shared foundations in use across five pods</span>
+            <span class="chip" role="listitem">About 40 specifications used the shared foundations</span>
+            <span class="chip" role="listitem">Final design approval</span>
+          </div>
+        </section>
+      </div>
+
+      <section id="artizent-story" class="afi-story" style="padding: 0" aria-label="Product decisions and outcomes">
+        <div class="card">
+          <a href="#" class="media-trigger" data-type="image" data-src="img/building-the-plane-while-its-in-fligh.jpg" data-title="Development began with key decisions still open" data-description="Development was already underway while the teams were still defining how insurance experts would configure products and which decisions needed review." data-proof-label="Why it mattered" data-proof="Each unresolved decision could trigger rework while delivery continued." aria-label="Open full image: An airplane being assembled while already in flight">
+            <img class="afi-story-image" style="object-position: 23% center" src="img/building-the-plane-while-its-in-fligh.jpg" alt="A commercial airplane being assembled while already flying" />
+          </a>
+          <div class="card-content">
+            <h2>The Challenge</h2>
+            <p>Five teams were writing code with AI. When requirements conflicted, who decided which rule to follow?</p>
+          </div>
+        </div>
+        <div class="card">
+          <a href="#" class="media-trigger" data-type="image" data-src="img/square_peg.jpg" data-title="The same requirements could produce different results" data-description="Code generation could produce different behavior from the same requirements. When requirements conflicted, AI chose which one to follow. Teams then had to correct the output or reopen decisions." data-proof-label="Why it mattered" data-proof="Product needed a way to resolve conflicts before code generation." aria-label="Open full image: A square block being forced into a smaller round opening">
+            <img class="afi-story-image" style="object-position: 41% center" src="img/square_peg.jpg" alt="A professional forcing an oversized square block into a smaller round opening" />
+          </a>
+          <div class="card-content">
+            <h2>The Decision</h2>
+            <p>I helped build a tool so product teams could review prototypes and resolve conflicts before AI generated code.</p>
+          </div>
+        </div>
+        <div class="card">
+          <a href="#" class="media-trigger" data-type="image" data-src="img/finishing-blueprint.jpg" data-title="Five pods needed a shared basis for code generation" data-description="Teams needed a common reference for customer goals, workflows, and approved decisions while development continued across five pods." data-proof-label="Why it mattered" data-proof="Reviewed specifications gave teams and AI a shared source for implementation." aria-label="Open full image: A hand completing an unfinished aircraft blueprint">
+            <img class="afi-story-image" style="object-position: 50% center" src="img/finishing-blueprint.jpg" alt="A hand completing the unfinished blueprint of an aircraft" />
+          </a>
+          <div class="card-content">
+            <h2>What Changed</h2>
+            <p>All five teams used the same standards across about 40 specifications that guided code generation.</p>
+          </div>
         </div>
       </section>
 
@@ -61,9 +98,6 @@
             <p>To help Insurity set its platform apart, the team designed how insurance experts could switch from manual configuration to AI assistance. They could track agents’ progress and supply missing requirements while creating product lines and defining underwriting rules.</p>
             <p>Insurance subject matter experts reviewed the design, and the team implemented it for the MVP.</p>
           </div>
-          <a href="https://www.youtube.com/watch?v=FEzeG3PjiR4" class="challenge-video-placeholder media-trigger" data-type="youtube" data-video="https://www.youtube.com/embed/FEzeG3PjiR4?rel=0" data-aspect="16:9" aria-label="Play the Artizent case-study video">
-            <img src="img/artizent-vid-thumb.jpg" width="1200" height="675" decoding="async" alt="Some Assembly Required — Artizent case-study video on product vision and AI-assisted delivery" />
-          </a>
         </div>
       </section>
 
@@ -71,26 +105,6 @@
         <h2 id="artizent-challenge-title">Challenge</h2>
         <p>Development was already underway when five delivery pods needed to build toward one experience for insurance experts. The same requirements could produce different results from one code generation run to the next. When a product decision was missing, AI could fill the gap with behavior no one had approved. When requirements conflicted, AI chose which one to follow. Teams then had to correct the output or revisit decisions they thought were settled.</p>
         <p>Every pod needed a way to resolve conflicting requirements and carry approved decisions into code while development continued.</p>
-        <div class="card-container challenge-story-strip" role="group" aria-label="Challenge visual story">
-          <div class="card">
-            <a href="#" class="media-trigger" data-type="image" data-src="img/building-the-plane-while-its-in-fligh.jpg" data-title="Development began with key decisions still open" data-description="Development was already underway while the teams were still defining how insurance experts would configure products and which decisions needed review." data-proof-label="Why it mattered" data-proof="Each unresolved decision could trigger rework while delivery continued." aria-label="Open full image: An airplane being assembled while already in flight">
-              <img src="img/building-the-plane-while-its-in-fligh.jpg" alt="A commercial airplane being assembled while already flying" />
-            </a>
-            <div class="card-content"><p>Development was underway while key product decisions were still open.</p></div>
-          </div>
-          <div class="card">
-            <a href="#" class="media-trigger" data-type="image" data-src="img/square_peg.jpg" data-title="The same requirements could produce different results" data-description="Code generation could produce different behavior from the same requirements. When requirements conflicted, AI chose which one to follow. Teams then had to correct the output or reopen decisions." data-proof-label="Why it mattered" data-proof="Product needed a way to resolve conflicts before code generation." aria-label="Open full image: A square block being forced into a smaller round opening">
-              <img src="img/square_peg.jpg" alt="A professional forcing an oversized square block into a smaller round opening" />
-            </a>
-            <div class="card-content"><p>The same requirements could generate different behavior. When requirements conflicted, AI chose which one to follow.</p></div>
-          </div>
-          <div class="card">
-            <a href="#" class="media-trigger" data-type="image" data-src="img/finishing-blueprint.jpg" data-title="Five pods needed a shared basis for code generation" data-description="Teams needed a common reference for customer goals, workflows, and approved decisions while development continued across five pods." data-proof-label="Why it mattered" data-proof="Reviewed specifications gave teams and AI a shared source for implementation." aria-label="Open full image: A hand completing an unfinished aircraft blueprint">
-              <img src="img/finishing-blueprint.jpg" alt="A hand completing the unfinished blueprint of an aircraft" />
-            </a>
-            <div class="card-content"><p>Five pods needed to resolve those decisions and carry them into code while delivery continued.</p></div>
-          </div>
-        </div>
       </section>
 
       <section id="artizent-vision" aria-labelledby="artizent-vision-title">
@@ -150,7 +164,7 @@
         <p class="note">The platform was still in development. Adoption of the full process varied across the broader organization, and customer and business outcomes had yet to be measured.</p>
       </section>
 
-      <section id="artizent-cta" class="content-invitation" data-cta="" data-cta-heading="What does your AI product need to do for customers?" data-cta-context="Bring a role or initiative you’re working on. In a 10-minute call, we’ll talk through what customers need to be able to do, which decisions are still open, and where my experience could help." data-cta-label="Schedule a call" data-cta-href="https://calendly.com/allan-zelsman/quick-call-with-allan" aria-label="Schedule a call"></section>
+      <section id="artizent-cta" class="content-invitation" data-cta="" data-cta-heading="What does your AI product need to do for customers?" data-cta-context="Bring one decision your team is weighing. We’ll spend ten minutes looking at what your customers need to do and how that could guide your next step." data-cta-label="Hop on a quick call" data-cta-href="contact.html" aria-label="Hop on a quick call"></section>
     </article>
   </section>
 

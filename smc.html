@@ -5,12 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Santa’s Magic Call</title>
   <meta name="description" content="Explore the product judgment behind Santa’s Magic Call: a founder-led, launched AI voice service connecting customer promise, character behavior, commerce, and service operations." />
-  <link rel="stylesheet" href="css/global.css?v=20261202-2" />
-  <link rel="stylesheet" href="css/afi.css" />
-  <link rel="stylesheet" href="css/artizent.css?v=20261229-1" />
-  <script src="local-scripts.js?v=20261227-1" defer></script>
+  <link rel="stylesheet" href="css/global.css?v=20261229-2" />
+  <link rel="stylesheet" href="css/afi.css?v=20261229-2" />
+  <link rel="stylesheet" href="css/artizent.css?v=20261229-2" />
+  <script src="local-scripts.js?v=20261229-2" defer></script>
   <style>
-    /* Page-specific overrides (optional) can go here if needed */
+    #smc-story .card img { object-position: center 35%; }
+    #smc-story .card:nth-child(2) img { object-position: center 40%; }
+    .launch-clips {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin: 1rem 0 2rem;
+    }
+    .launch-clips .card { margin: 0; width: auto; max-width: none; }
+    .launch-clips .case-video { position: relative; }
+    .launch-clips img { aspect-ratio: 1; }
+    @media (max-width: 960px) {
+      .launch-clips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 700px) {
+      #smc-story .card:first-child img { object-position: 10% center; }
+    }
+    @media (max-width: 540px) {
+      .launch-clips { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -26,26 +45,56 @@
   <!-- Main content section -->
   <section class="content-container" aria-label="Main Content">
     <article aria-label="Santa’s Magic Call Case Study">
-      <section id="smc-hero" aria-labelledby="smc-hero-title">
-        <h1 class="with-subtitle" id="smc-hero-title">The magic was the promise. A dependable AI service was the challenge.</h1>
-        <p class="subtitle">As founder, I took Santa’s Magic Call from concept to a live, purchasable voice-AI service in about a month. I shaped the character experience, safeguards, and purchase flow around what children and parents needed from the call.</p>
+      <section id="smc-hero" class="case-opening" aria-labelledby="smc-hero-title">
+        <h1 class="with-subtitle" id="smc-hero-title">How do you keep Santa in character without promising YOUR child a Ferrari?</h1>
+        <a href="https://www.youtube.com/watch?v=S7nCSgv4O0Q" class="media-trigger case-video" data-type="youtube" data-video="https://www.youtube.com/embed/S7nCSgv4O0Q?rel=0" data-aspect="16:9" aria-label="Watch Santa’s Magic Call, a voice AI product case study (1 minute 2 seconds)">
+          <img src="img/smc-vid-thumb.jpg" width="1200" height="675" decoding="async" alt="Santa Said No! — Santa’s Magic Call case study" />
+          <span class="video-duration">1:02</span>
+        </a>
+        <p class="subtitle">As solo founder, I took Santa’s Magic Call <strong>from concept to commercial launch in about a month.</strong> Parents could purchase a call with an AI Santa and control access. I had to make sure Santa could handle even the wildest wish.</p>
+
+        <!-- At a Glance -->
+        <section aria-labelledby="mandate-title">
+          <h2 id="mandate-title">At a Glance</h2>
+
+          <div class="chip-row" role="list">
+            <span class="chip" role="listitem"><strong>Solo founder</strong></span>
+            <span class="chip" role="listitem"><strong>Live voice-AI product</strong></span>
+            <span class="chip" role="listitem"><strong>Parent-controlled access</strong></span>
+          </div>
+        </section>
       </section>
 
-      <!-- Case Study Bridge-->
 
-
-      <!-- At a Glance -->
-      <section class="padding-top-medium" aria-labelledby="mandate-title">
-        <h2 id="mandate-title">At a Glance</h2>
-
-        <div class="chip-row" role="list">
-          <span class="chip" role="listitem"><strong>Solo founder</strong></span>
-          <span class="chip" role="listitem"><strong>Live voice-AI product</strong></span>
-          <span class="chip" role="listitem"><strong>Parent-controlled access</strong></span>
+      <section id="smc-story" class="afi-story" aria-label="How Santa handles an extravagant wish">
+        <div class="card">
+          <a href="#" class="media-trigger" data-type="image" data-src="img/SMC_toolSelection.jpg" data-title="Choose the experience before choosing the tools" data-description="The work began with the promise to families: a short, warm conversation with clear boundaries. That promise guided which behaviors, flows, and technologies belonged in the prototype." data-proof="Product intent gave the build a basis for prioritization. This illustration represents the decision process." aria-label="Open image and story: defining the experience before selecting tools">
+            <img class="afi-story-image" src="img/SMC_toolSelection.jpg" alt="Santa selects tools at a workbench, illustrating deliberate product choices before implementation." />
+          </a>
+          <div class="card-content">
+            <h2>The Challenge</h2>
+            <p>Children can ask Santa for anything. How do you preserve the magic without making promises parents have to keep?</p>
+          </div>
         </div>
-
+        <div class="card">
+          <a href="#" class="media-trigger" data-type="image" data-src="img/SMC_santaAtWorkbench.jpg" data-title="Rehearse the moments that could break trust" data-description="Simulated parent and child scenarios surfaced sensitive requests, inconsistent character behavior, and the need for gentle redirects. Those rehearsals informed explicit behavioral constraints and prototype decisions." data-proof="Uncertainty became a set of product decisions to investigate. This conceptual image illustrates rehearsal; it is not a record of testing with children." aria-label="Open image and story: rehearsing behavior risks">
+            <img class="afi-story-image" src="img/SMC_santaAtWorkbench.jpg" alt="Santa at his workbench examining an AI unicorn prototype before testing for safety and behavior." />
+          </a>
+          <div class="card-content">
+            <h2>The Decision</h2>
+            <p>I established guardrails that allowed Santa to redirect unrealistic requests while staying in character.</p>
+          </div>
+        </div>
+        <div class="card">
+          <a href="#" class="media-trigger" data-type="image" data-src="img/SMC_santaSnowglobe.jpg" data-title="The Ferrari rehearsal" data-description="During a rehearsal, I told Santa I wanted a Ferrari. He asked whether I had a driver’s license. When I said no, he suggested we hold off on that wish." data-proof-label="Why it mattered" data-proof="Santa stayed in character and avoided promising the gift. The exchange illustrates how the guardrail worked in a rehearsal." aria-label="Open image and story about the Ferrari rehearsal">
+            <img class="afi-story-image" src="img/SMC_santaSnowglobe.jpg" alt="Santa looking into a glowing snow globe." />
+          </a>
+          <div class="card-content">
+            <h2>What Changed</h2>
+            <p>During rehearsal, Santa asked if I had a driver’s license. When I said no, he suggested we hold off on the Ferrari.</p>
+          </div>
+        </div>
       </section>
-
 
       <!-- Project Overview -->
       <section id="project-overview" class="responsive-row" aria-labelledby="project-overview-title">
@@ -70,20 +119,13 @@
 
       <!-- Challenge section -->
       <section id="smc-challenge" aria-labelledby="smc-challenge-title">
-        <div class="challenge-intro">
-          <div>
-            <h2 id="smc-challenge-title">Challenge</h2>
-            <p>
-              The opportunity was a focused holiday conversation at home, with less emphasis on screens and gift lists. The challenge was making that promise credible when an AI agent could respond unpredictably.
-            </p>
-            <p>
-              A child-facing service needed more than a friendly voice: clear behavioral limits, parent-controlled access, a bounded session, and reliable operation. A failure in any one of those layers could undermine the entire experience.
-            </p>
-          </div>
-          <a href="https://www.youtube.com/watch?v=S7nCSgv4O0Q" class="challenge-video-placeholder media-trigger case-video" data-type="youtube" data-video="https://www.youtube.com/embed/S7nCSgv4O0Q?rel=0" data-aspect="16:9" aria-label="Watch Santa’s Magic Call, a voice AI product case study">
-            <img src="img/smc-vid-thumb.jpg" width="1200" height="675" decoding="async" alt="Santa Said No! — Santa’s Magic Call case study" />
-          </a>
-        </div>
+        <h2 id="smc-challenge-title">Challenge</h2>
+        <p>
+          The opportunity was a focused holiday conversation at home, with less emphasis on screens and gift lists. The challenge was making that promise credible when an AI agent could respond unpredictably.
+        </p>
+        <p>
+          A child-facing service needed more than a friendly voice: clear behavioral limits, parent-controlled access, a bounded session, and reliable operation. A failure in any one of those layers could undermine the entire experience.
+        </p>
         <ul class="po-moves">
           <li><strong>Unpredictable behavior could break the promise.</strong> Unexpected questions and sensitive topics required clear boundaries without losing Santa’s warmth or disrupting family traditions.</li>
           <li><strong>Parents needed confidence in the whole service.</strong> Purchase, access, and session limits had to be understandable, alongside the conversation itself.</li>
@@ -105,45 +147,6 @@
         </ul>
       </section>
 
-      <!-- Marketing videos: visibility and product positioning -->
-      <div class="card-container" aria-labelledby="marketing-examples-title">
-        <h2 class="sr-only" id="marketing-examples-title">Building visibility through character-led content</h2>
-
-        <div class="card">
-          <a href="#" class="media-trigger" data-type="youtube" data-video="https://www.youtube.com/embed/nhI4hL4bmuE" data-aspect="9:16" aria-label="Play video: POV: Your kid just asked for a unicorn for Christmas">
-            <img src="img/SMC_unicornGoneWild.jpg" alt="Thumbnail: chaotic holiday experience—unicorn wish gone wild" />
-          </a>
-          <div class="card-content">
-            <p>
-              <strong>Earn attention through humor.</strong> A playful take on an extravagant Christmas wish introduced the character and directed viewers to the website.
-            </p>
-          </div>
-        </div>
-
-        <div class="card" role="group" aria-labelledby="smc-santaCoco-title" aria-describedby="smc-santaCoco-desc">
-            <a href="#" class="media-trigger" data-type="youtube" data-video="https://www.youtube.com/embed/OuFx4ysYcQg" aria-label="Play marketing video: Santa as a calm, grounded character">
-              <img src="img/SMC_santaCoco.jpg" alt="Santa as a calm, grounded character: warm light, soft posture." />
-            </a>
-            <div class="card-content">
-                <h3 class="sr-only" id="smc-santaCoco-title">Santa as a calm, grounded character</h3>
-                <p id="smc-santaCoco-desc">
-                    <strong>Make the character recognizable.</strong> Warmth and personality brought the product’s tone into the marketing, giving viewers a feel for the experience before visiting the website.
-                </p>
-            </div>
-        </div>
-
-        <div class="card" aria-label="Parent and child at home — a simple, focused moment of connection.">
-          <a href="#" class="media-trigger" data-type="youtube" data-video="https://www.youtube.com/embed/sKKxI6AxWSw" aria-label="Play marketing video: a focused moment of connection at home">
-            <img src="img/SMC_elfChild.jpg" alt="Parent and child at home in a simple, focused moment of connection." />
-          </a>
-          <div class="card-content">
-            <p>
-              <strong>Show what the experience offers.</strong> An at-home moment of connection made the family promise tangible, with a website invitation carrying interest into the next step.
-            </p>
-          </div>
-        </div>
-      </div>
-
       <!-- Approach -->
       <section id="smc-approach" aria-labelledby="smc-approach-title">
         <h2 id="smc-approach-title">Approach</h2>
@@ -154,56 +157,54 @@
           <li><strong>Connect the promise to the operating model.</strong> Linked checkout, automation, magic-link access, and time-limited voice sessions. During development, this exposed reliable call initiation as a dependency requiring further work.</li>
           <li><strong>Keep the launch story consistent with the product.</strong> Developed the <a href="https://santasmagiccall.com" target="_blank" rel="noopener noreferrer">landing page</a>, character-led videos, and launch concepts around the same warmth and playfulness, rather than treating marketing as a separate promise.</li>
         </ul>
-
-        <aside class="decision-callout" aria-label="A redirect that kept the character intact">
-          <p class="decision-callout-lead">Keep the warmth. Redirect the wish.</p>
-          <p>During a rehearsal, I told Santa I wanted a Ferrari. He asked whether I had a driver’s license. When I said no, he suggested we hold off on that wish.</p>
-          <p>The exchange showed a gentle redirect working in context: Santa stayed playful and in character without promising the gift. That was the behavior I was looking for—boundaries that felt like part of the conversation.</p>
-        </aside>
       </section>
 
-      <!-- Approach Examples (elfThumb placeholders) -->
-      <div class="card-container" aria-labelledby="approach-examples-title">
-        <h2 class="sr-only" id="approach-examples-title">Approach Examples</h2>
-
-        <div class="card" aria-label="Santa selecting tools at his workbench — choosing ideas and prompts to test.">
-
-            <a href="#" class="media-trigger" data-type="image" data-src="img/SMC_toolSelection.jpg" data-title="Choose the experience before choosing the tools" data-description="The work began with the promise to families: a short, warm conversation with clear boundaries. That promise guided which behaviors, flows, and technologies belonged in the prototype." data-proof="Product intent gave the build a basis for prioritization. This illustration represents the decision process." aria-label="Open image and story: defining the experience before selecting tools">
-              <img src="img/SMC_toolSelection.jpg" alt="Santa selects tools at a workbench, illustrating deliberate product choices before implementation." />
+      <section aria-labelledby="marketing-examples-title">
+        <h2 id="marketing-examples-title">Launch marketing videos</h2>
+        <div class="launch-clips">
+          <div class="card">
+            <a href="#" class="media-trigger" data-type="youtube" data-video="https://www.youtube.com/embed/nhI4hL4bmuE" data-aspect="9:16" aria-label="Play video: POV: Your kid just asked for a unicorn for Christmas">
+              <img src="img/SMC_unicornGoneWild.jpg" alt="Thumbnail: chaotic holiday experience—unicorn wish gone wild" />
             </a>
-          <div class="card-content">
-            <p>
-              <strong>Start with the promise.</strong> Decide what the experience must deliver before selecting what to build.
-            </p>
+            <div class="card-content">
+              <p>
+                <strong>Earn attention through humor.</strong> A playful take on an extravagant Christmas wish introduced the character and directed viewers to the website.
+              </p>
+            </div>
+          </div>
+
+          <div class="card" role="group" aria-labelledby="smc-santaCoco-title" aria-describedby="smc-santaCoco-desc">
+              <a href="#" class="media-trigger" data-type="youtube" data-video="https://www.youtube.com/embed/OuFx4ysYcQg" aria-label="Play marketing video: Santa as a calm, grounded character">
+                <img src="img/SMC_santaCoco.jpg" alt="Santa as a calm, grounded character: warm light, soft posture." />
+              </a>
+              <div class="card-content">
+                  <h3 class="sr-only" id="smc-santaCoco-title">Santa as a calm, grounded character</h3>
+                  <p id="smc-santaCoco-desc">
+                      <strong>Make the character recognizable.</strong> Warmth and personality brought the product’s tone into the marketing, giving viewers a feel for the experience before visiting the website.
+                  </p>
+              </div>
+          </div>
+
+          <div class="card" aria-label="Parent and child at home — a simple, focused moment of connection.">
+            <a href="#" class="media-trigger" data-type="youtube" data-video="https://www.youtube.com/embed/sKKxI6AxWSw" aria-label="Play marketing video: a focused moment of connection at home">
+              <img src="img/SMC_elfChild.jpg" alt="Parent and child at home in a simple, focused moment of connection." />
+            </a>
+            <div class="card-content">
+              <p>
+                <strong>Show what the experience offers.</strong> An at-home moment of connection made the family promise tangible, with a website invitation carrying interest into the next step.
+              </p>
+            </div>
+          </div>
+          <div class="card">
+            <a href="#" class="media-trigger case-video" data-type="youtube" data-video="https://www.youtube.com/embed/DVirbKSk3_I" aria-label="Play launch video featuring Santa’s Mallet Test">
+              <img src="img/SMC_MalletStrike.jpg" alt="Santa strikes a toy unicorn with a mallet in a shower of sparks." />
+            </a>
+            <div class="card-content">
+              <p><strong>Put Santa to the test.</strong> The Mallet Test turns the idea of testing Santa’s limits into a workshop comedy.</p>
+            </div>
           </div>
         </div>
-
-        <div class="card" aria-label="Santa examining an AI unicorn prototype before the Mallet Test — evaluating model behavior and safety.">
-          
-          
-            <a href="#" class="media-trigger" data-type="image" data-src="img/SMC_santaAtWorkbench.jpg" data-title="Rehearse the moments that could break trust" data-description="Simulated parent and child scenarios surfaced sensitive requests, inconsistent character behavior, and the need for gentle redirects. Those rehearsals informed explicit behavioral constraints and prototype decisions." data-proof="Uncertainty became a set of product decisions to investigate. This conceptual image illustrates rehearsal; it is not a record of testing with children." aria-label="Open image and story: rehearsing behavior risks">
-            <img src="img/SMC_santaAtWorkbench.jpg" alt="Santa at his workbench examining an AI unicorn prototype before testing for safety and behavior." />
-          </a>
-          <div class="card-content">
-            <p>
-              <strong>Find where trust could break.</strong> Rehearse difficult scenarios and turn them into explicit behavior requirements.
-            </p>
-          </div>
-        </div>
-
-        <div class="card" aria-label="Climax of the Mallet Test: Santa strikes the AI unicorn prototype with a mallet to evaluate failure modes.">
-          
-
-            <a href="#" class="media-trigger" data-type="youtube" data-video="https://www.youtube.com/embed/DVirbKSk3_I" aria-label="Open full image: Santa striking an AI unicorn prototype with a mallet during the Mallet Test; the scene shows the testing climax and Santa's satisfied reaction.">
-            <img src="img/SMC_MalletStrike.jpg" alt="Santa striking an AI unicorn prototype with a mallet during the Mallet Test; the scene shows the testing climax and Santa's satisfied reaction." />
-          </a>
-          <div class="card-content">
-            <p>
-              <strong>Carry the promise into the story.</strong> Launch content made the same product principles visible through humor and character.
-            </p>
-          </div>
-        </div>
-      </div>
+      </section>
 
       <!-- Transformation -->
       <section id="smc-outcomes" aria-labelledby="smc-transformation-title">
@@ -224,7 +225,7 @@
       </section>
 
       <!-- Takeaways -->
-      <section id="smc-cta" class="content-invitation" data-cta="" data-cta-heading="What needs to work before your AI product can launch?" data-cta-context="If you’re taking an AI product to market or hiring someone to lead it, let’s spend 10 minutes on what customers are buying, what the service needs to deliver, and where my experience could help." data-cta-label="Schedule a call" data-cta-href="https://calendly.com/allan-zelsman/quick-call-with-allan" aria-label="Schedule a call"></section>
+      <section id="smc-cta" class="content-invitation" data-cta="" data-cta-heading="What needs to work before your AI product can launch?" data-cta-context="If you’re taking an AI product to market or hiring someone to lead it, bring one launch concern. We’ll spend ten minutes looking at what needs to work for your first customer." data-cta-label="Hop on a quick call" data-cta-href="contact.html" aria-label="Hop on a quick call"></section>
 </article>
   </section>
 

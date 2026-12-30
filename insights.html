@@ -1,24 +1,123 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Product Transformation Insights | Allan Zelsman</title>
-  <meta name="description" content="Why faster AI development can leave customer outcomes unchanged—and how product leaders can identify the decisions and dependencies behind the gap." />
-  <link rel="stylesheet" href="css/global.css?v=20261202-2" />
-  <script src="local-scripts.js?v=20261026-2" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI and Product Leadership Insights | Allan Zelsman</title>
+  <meta name="description" content="Allan Zelsman answers six questions about AI drift, decision-making, software delivery, customer experience and operational risk.">
+  <link rel="canonical" href="https://allanzelsman.com/insights.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI and Product Leadership Insights">
+  <meta property="og:description" content="Allan Zelsman answers six questions about AI drift, decision-making, software delivery, customer experience and operational risk.">
+  <meta property="og:url" content="https://allanzelsman.com/insights.html">
+  <meta property="og:image" content="https://allanzelsman.com/img/CGI-coherance.jpg">
+  <link rel="stylesheet" href="css/global.css?v=20261229-2">
+  <link rel="stylesheet" href="css/insights.css?v=2">
+  <script type="application/ld+json">{
+  "@type": "CollectionPage",
+  "name": "Insights",
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Who decides what your AI is allowed to decide?",
+        "url": "https://allanzelsman.com/ai-decision-authority.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Why isn’t faster AI development producing better product outcomes?",
+        "url": "https://allanzelsman.com/ai-development-product-outcomes.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Are you using AI to automate a process you should be redesigning?",
+        "url": "https://allanzelsman.com/ai-automation-process-redesign.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "How do you know whether AI is actually improving the customer experience?",
+        "url": "https://allanzelsman.com/ai-customer-experience.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "When is 99.9% AI accuracy simply unacceptable?",
+        "url": "https://allanzelsman.com/ai-accuracy-at-scale.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "How do you keep AI from drifting away from the job you gave it?",
+        "url": "https://allanzelsman.com/ai-drift.html"
+      }
+    ]
+  },
+  "@context": "https://schema.org",
+  "url": "https://allanzelsman.com/insights.html",
+  "author": {
+    "@type": "Person",
+    "name": "Allan Zelsman",
+    "url": "https://allanzelsman.com/about.html"
+  },
+  "inLanguage": "en"
+}</script>
+  <script src="local-scripts.js?v=20261229-2" defer></script>
 </head>
 <body>
-  <main id="main-container" class="container" tabindex="-1">
-    <header id="header" role="banner"></header>
-    <div class="hero bordered">
-      <img src="img/Insights-hero.jpg" alt="Allan Zelsman beside a brightly lit Freak Out carnival ride at night" />
-    </div>
-    <section class="content-container" aria-labelledby="insights-title">
-      <h1 id="insights-title">Insights</h1>
-      <p>Perspectives on AI-enabled product transformation, customer understanding, and the decisions that connect faster delivery to business results.</p>
+<div id="main-container">
+  <div id="header"></div>
+  <main class="insights faq">
+    <h1>Insights</h1>
+    <p class="dek">Questions about AI and product leadership, answered by <a href="about.html" rel="author">Allan Zelsman</a>.</p>
+    <div class="questions">
+      <details class="question" id="ai-decision-authority">
+        <summary><h2>Who decides what your AI is allowed to decide?</h2></summary>
+        <div class="answer">
+        <div class="prose">
+<p>If you’ve ever had to explain to a customer that someone in your organization promised them something they shouldn’t have, you’ll appreciate the opportunity AI presents.</p>
+<p><strong>You can now do it at scale.</strong></p>
+<p>Suppose a customer has just been in a car accident. They ask your AI-powered insurance assistant, “Can I go ahead and rent a car?”</p>
+<p>“Absolutely. Your policy includes rental car coverage.”</p>
+<p>The coverage information is accurate. The customer is on their way to the rental counter.</p>
+<p>Who authorized the rental?</p>
+<p>I found myself wrestling with a surprisingly similar problem while trying to prevent Santa Claus from promising children Ferraris.</p>
+<p>During a rehearsal for Santa’s Magic Call, I told Santa I wanted a Ferrari for Christmas. He asked me if I had a driver’s license.</p>
+<p>When I said no, he suggested we hold off on the Ferrari.</p>
+<p>I laughed out loud.</p>
+<p>Santa had considerable freedom to entertain my request. He couldn’t make a promise someone else would have to keep.</p>
+<p>The person responsible for authorizing the rental should also be responsible for deciding what the AI is allowed to promise on their behalf.</p>
+<p>Try this with your own AI assistant. Give the same conversation to the customer and the person responsible for approving the request. Ask each of them what’s been agreed to.</p>
+<p><strong>Do you get the same answer?</strong></p>
+        </div>
+        <p class="evidence"><a href="smc.html">Watch Santa’s Magic Call · 1:02</a></p>
+        <a class="permalink" href="ai-decision-authority.html" aria-label="Open a separate page for Who decides what your AI is allowed to decide?">Link to this answer ↗</a>
+        </div>
+      </details>
+      <details class="question" id="ai-development-product-outcomes">
+        <summary><h2>Why isn’t faster AI development producing better product outcomes?</h2></summary>
+        <div class="answer">
+        <div class="prose">
+<p>You know that meeting you’ve been trying to schedule for the last three weeks?</p>
+<p>The one where five people need to agree on how a particular feature should work?</p>
+<p>Well, good news.</p>
+<p>With AI, your development team can now build it before everyone’s available to discuss it.</p>
+<p>In fact, if you have five development teams, there’s a reasonable chance you’ll have five working versions to choose from.</p>
+<p>While working with Artizent on an AI-enabled insurance platform, I helped establish a shared product and experience foundation across five delivery teams.</p>
+<p>We documented customer goals, workflows, terminology and experience standards that informed about 40 functional specifications.</p>
+<p>We also gave Product a way to review working prototypes. When that review changed how a feature should work, the approved change went back into the specification used to generate the code.</p>
+<p>That last step is worth a look in your own organization.</p>
+<p><strong>When everyone finally agrees on Thursday, how does the AI generating code on Friday find out?</strong></p>
+        </div>
+        <p class="evidence"><a href="artizent.html">Watch Artizent · 1:14</a></p>
+        <a class="permalink" href="ai-development-product-outcomes.html" aria-label="Open a separate page for Why isn’t faster AI development producing better product outcomes?">Link to this answer ↗</a>
+    <section class="extended" aria-label="Further reading">
       <details id="faster-ai-better-outcomes" class="insight-accordion">
-        <summary><h2 id="first-insight-title">Why isn’t faster AI development producing better product outcomes?</h2></summary>
+        <summary><h2 id="first-insight-title">Why faster delivery can still leave a customer stuck · Extended analysis</h2></summary>
         <article class="insight-accordion__body" aria-labelledby="first-insight-title">
 <p>Each team can deliver successfully while the product still fails the customer. AI can accelerate that pattern: more implementation moves forward while decisions affecting the complete customer experience remain unresolved.</p>
 <p>Consider a product review. Engineering reports faster delivery. Design has simplified key screens. Product has shipped its priority features.</p>
@@ -74,7 +173,113 @@
         </article>
       </details>
     </section>
-    <footer id="footer" role="contentinfo"></footer>
+        </div>
+      </details>
+      <details class="question" id="ai-automation-process-redesign">
+        <summary><h2>Are you using AI to automate a process you should be redesigning?</h2></summary>
+        <div class="answer">
+        <div class="prose">
+<p>Walk into a car dealership and ask how much a car costs.</p>
+<p>Imagine the salesperson asking for your driver’s license, employment history, financing preferences and the details of your trade-in.</p>
+<p>You’d probably leave.</p>
+<p>Somewhere in the dealership, a meeting is subsequently held to determine why so many potential customers are abandoning the sales process.</p>
+<p>Someone suggests AI.</p>
+<p>Six months later, you return to the dealership.</p>
+<p>You can now provide all that information in half the time.</p>
+<p><strong>You still don’t know how much the car costs.</strong></p>
+<p>While leading the digital sales experience at American Family Insurance, I proposed giving shoppers a clearly labeled price estimate in three steps.</p>
+<p>Our research had helped us distinguish between someone comparing prices and someone ready to purchase insurance. An early estimate could help the first person decide whether to continue to a detailed quote.</p>
+<p>Both might click “Get a Quote.”</p>
+<p>If that’s the closest thing you’ve given me to a button that says “How much is it?”, I’ll click it, too.</p>
+<p><strong>How much of your customer’s intent are you inferring from the choices you gave them?</strong></p>
+        </div>
+        <p class="evidence"><a href="afi.html">Watch American Family Insurance · 1:35</a></p>
+        <a class="permalink" href="ai-automation-process-redesign.html" aria-label="Open a separate page for Are you using AI to automate a process you should be redesigning?">Link to this answer ↗</a>
+        </div>
+      </details>
+      <details class="question" id="ai-customer-experience">
+        <summary><h2>How do you know whether AI is actually improving the customer experience?</h2></summary>
+        <div class="answer">
+        <div class="prose">
+<p>I can think of a remarkably inexpensive way to reduce the number of calls to your customer service department.</p>
+<p><strong>Stop answering the phone.</strong></p>
+<p>Now suppose your first quarterly report following the introduction of an AI assistant looks like this.</p>
+<ul><li>Call volume is down 30%.</li><li>Average interaction time has been cut in half.</li><li>80% of conversations are completed without human intervention.</li></ul>
+<p>I’d be encouraged by those numbers. I’d also have a question.</p>
+<p>What happened to the customers?</p>
+<p>Someone who got exactly what they needed and someone who gave up can look remarkably similar in a performance report.</p>
+<p>At Zurich Insurance’s Investor Day, Harry Parsonson, Head of Global Retail Claims, described how his team was using AI to review closed claims. One of the questions they asked was, “Did the customer get the right outcome?”</p>
+<p>I’d borrow that question for your next quarterly review.</p>
+<p>Take a sample of conversations your AI considers resolved. Pick one customer request, say, a change of address. Then follow it through to the next statement.</p>
+<p><strong>Where did you send it?</strong></p>
+        </div>
+        <p class="evidence"><a href="https://stockanalysis.com/quote/swx/ZURN/transcripts/805069-investor-day-2026/">Zurich Insurance · Investor Day 2026</a></p>
+        <a class="permalink" href="ai-customer-experience.html" aria-label="Open a separate page for How do you know whether AI is actually improving the customer experience?">Link to this answer ↗</a>
+        </div>
+      </details>
+      <details class="question" id="ai-accuracy-at-scale">
+        <summary><h2>When is 99.9% AI accuracy simply unacceptable?</h2></summary>
+        <div class="answer">
+        <div class="prose">
+<p>At some point during your AI initiative, someone’s going to ask, “How accurate does this thing need to be before we’re comfortable putting it into production?”</p>
+<p>At Citi’s 2026 Investor Day, Shahmir Khaliq put that question into perspective with a hypothetical example.</p>
+<p>At 20 million transactions a day, 99.9% accuracy could leave you with 20,000 mistakes to resolve.</p>
+<p>One of the solutions frequently proposed in these situations is to keep a human in the loop.</p>
+<p><strong>I’d like to meet that human.</strong></p>
+<p>And how, exactly, are we planning to tell them which 20,000 we got wrong?</p>
+<p>During my work on CGI Momentum, we paid particular attention to what happened when someone encountered an error in a complex form. In usability tests, clearer guidance helped newer associates identify and correct errors with less help from senior colleagues.</p>
+<p>That’s the part of an AI demonstration I’d ask to see.</p>
+<p>Show me a transaction the system flags for review. What does the person receiving it see? Can they tell what went wrong? Do they have the authority to correct it?</p>
+<p>And while we’re looking at that one, <strong>how many more have landed in their queue?</strong></p>
+        </div>
+        <p class="evidence"><a href="cgi.html">Watch CGI Momentum · 1:32</a> · <a href="https://www.citigroup.com/rcs/citigpa/storage/public/investor-day/citi-ID26-q-and-a-transcript.pdf#page=15">Citi · Investor Day 2026, p. 15</a></p>
+        <a class="permalink" href="ai-accuracy-at-scale.html" aria-label="Open a separate page for When is 99.9% AI accuracy simply unacceptable?">Link to this answer ↗</a>
+        </div>
+      </details>
+      <details class="question" id="ai-drift">
+        <summary><h2>How do you keep AI from drifting away from the job you gave it?</h2></summary>
+        <div class="answer">
+        <div class="prose">
+<p>My AI has all the confidence of a senior executive and the institutional memory of a goldfish.</p>
+<p>Here’s the kind of conversation I’d happily retire.</p>
+<p><strong>Me:</strong> “Did you test it?”</p>
+<p><strong>AI:</strong> “I’ve put together a handy checklist so you can test it yourself.”</p>
+<p><strong>Me:</strong> “That’s my checklist.”</p>
+<p><strong>AI:</strong> “Would you like it as a PDF?”</p>
+<p>Somewhere along the way, my assistant had learned to delegate.</p>
+<p>To me.</p>
+<p>Our AI kept drifting, so we gave it a Brain.</p>
+<p>It’s a shared record of the decisions we’ve already made.</p>
+<p>Before we give our AI team an assignment, we establish what they’re responsible for, what they need to test and what evidence we expect to see when they tell us they’re finished.</p>
+<p>Consider a simple example.</p>
+<p>It’s 11:48 p.m. Your credit card bill is due today.</p>
+<p>You tap “Pay now.” The app spins. Then it closes.</p>
+<p>You open it again. Same balance. Same “Pay now” button.</p>
+<p><em>“Did I just pay my credit card, or am I about to pay it twice?”</em></p>
+<p>If we’re designing that application, here’s the conversation I’d much rather have when the prototype comes back for review.</p>
+<p><strong>AI:</strong> “I found a screen where the payment was pending but the customer couldn’t tell. I added the amount and a ‘Payment pending’ message, then closed and reopened the app. Both were still there.”</p>
+<p><strong>Me:</strong> “Did you run the rest of the checklist?”</p>
+<p><strong>AI:</strong> “Yes. Would you like the results as a PDF?”</p>
+<p><strong>Me:</strong> “Actually, I would.”</p>
+        </div>
+        <a class="permalink" href="ai-drift.html" aria-label="Open a separate page for How do you keep AI from drifting away from the job you gave it?">Link to this answer ↗</a>
+        </div>
+      </details>
+    </div>
+    <p class="ask">Have a question of your own? <a href="contact.html">Hop on a quick call →</a></p>
   </main>
+  <div id="footer"></div>
+</div>
+<script>
+  // Reveal the full essay when arriving from the short answer.
+  function revealExtendedAnalysis() {
+    if (location.hash !== '#first-insight-title') return;
+    document.getElementById('ai-development-product-outcomes').open = true;
+    document.getElementById('faster-ai-better-outcomes').open = true;
+    document.getElementById('first-insight-title').scrollIntoView();
+  }
+  window.addEventListener('hashchange', revealExtendedAnalysis);
+  window.addEventListener('load', revealExtendedAnalysis);
+</script>
 </body>
 </html>

@@ -1,0 +1,74 @@
+.insights {
+  --ink:#21192c;
+  --purple:#322649;
+  --lime:#ddff48;
+  --gap:clamp(18px,3vw,36px);
+  color:var(--ink);
+  padding:var(--gap);
+}
+.insights a {color:inherit}
+.insights a:focus-visible {outline:4px solid #a21e65;outline-offset:5px}
+.insights h1,.insights h2,.insights p {margin:0}
+.insights h1,.insights h2 {font-weight:700;letter-spacing:-.035em;text-wrap:pretty;line-height:1.13}
+.reading img {display:block;width:100%;object-fit:cover;aspect-ratio:2.45;border-bottom:3px solid var(--ink)}
+.topic {font-size:.81rem;text-transform:uppercase;letter-spacing:.105em;line-height:1.4;font-weight:700;background:#ffe76a;padding:4px 9px;color:var(--ink);display:inline-block}
+.invitation a {font-weight:700;font-size:16px;display:flex;gap:12px;align-items:center}
+.invitation span {font-size:1.4em;line-height:1}
+.extended {margin-top:var(--gap)}
+.extended summary h2 {font-size:1.22rem}
+.extended p {margin:0 0 1em;line-height:1.65}
+.extended .insight-accordion__body {padding:clamp(16px,5vw,66px)}
+.invitation {display:flex;align-items:center;justify-content:space-between;gap:20px;background:var(--purple);color:white;padding:var(--gap);margin-top:var(--gap)}
+.invitation h2 {font-size:1.65rem;margin-bottom:8px}
+.invitation p {line-height:1.55}
+.invitation a {flex-shrink:0;text-decoration:none}
+.invitation a:hover {text-decoration:underline}
+.back,.by a,.evidence a {font-weight:700;text-underline-offset:4px}
+.reading {display:grid;grid-template-columns:minmax(0,2fr) minmax(250px,1fr);gap:6%;margin:34px auto 52px}
+.reading h1 {font-size:clamp(32px,4vw,49px);margin:16px 0}
+.reading .by {font-size:1rem;border-bottom:2px solid;padding-bottom:22px;margin-bottom:26px}
+.prose p,.prose li {font-size:clamp(18px,1.6vw,20px);line-height:1.63;margin-bottom:1em}
+.prose ul {padding-left:1.4em;margin:0}
+.prose li {margin-bottom:.4em}
+.prose p:last-child {font-size:1.45rem;line-height:1.35}
+.reading aside img {aspect-ratio:1.65;border:3px solid var(--ink);box-shadow:4px 4px var(--ink)}
+.reading aside h2 {margin:30px 0 16px;font-size:1.4rem}
+.reading aside a {display:block;font-weight:700;border-top:1px solid;padding:16px 0;font-size:1.05rem;text-decoration:none}
+.reading aside a:hover {text-decoration:underline}
+.reading .evidence {font-size:1rem;line-height:1.9;color:#552980}
+@media(max-width:820px){
+  .invitation {flex-direction:column;align-items:flex-start;gap:14px}
+  .reading {display:block;margin:26px auto}
+  .reading aside img {display:none}
+}
+@media(max-width:700px){
+  .invitation a {font-size:15px;padding:12px}
+  .extended summary h2 {font-size:1rem}
+}
+
+.faq {max-width:1020px;margin:auto;padding-block:clamp(26px,4vw,56px)}
+.faq h1 {font-size:clamp(34px,4vw,46px)}
+.faq .dek,.faq .ask {line-height:1.5;font-size:clamp(16px,1.5vw,18px)}
+.faq .dek {margin:10px 0 28px}
+.faq .ask {margin-top:28px}
+.faq .ask a,.faq .answer a,.faq .dek a {color:#532c79;text-underline-offset:3px;font-weight:600}
+.questions {border-top:2px solid var(--purple)}
+.question {border-bottom:1px solid #a39a91;scroll-margin-top:16px}
+.question > summary {display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;cursor:pointer;list-style:none}
+.question > summary::-webkit-details-marker {display:none}
+.question > summary h2 {font-size:clamp(18px,1.75vw,22px);letter-spacing:-.015em;line-height:1.35;font-weight:600}
+.question > summary::after {content:'+';font:normal 28px/1 Arial;color:var(--purple)}
+.question[open] > summary::after {content:'−'}
+.question[open] > summary,.question > summary:hover {color:#75215a}
+.question > summary:focus-visible {outline:3px solid #75215a;outline-offset:2px}
+.answer {max-width:740px;padding-bottom:26px}
+.answer .prose p,.answer .prose li {font-size:clamp(17px,1.5vw,19px);line-height:1.55}
+.answer .evidence {line-height:1.7;margin-bottom:12px}
+.permalink {font-size:15px}
+.faq .extended .insight-accordion__body {padding:20px}
+@media(max-width:700px){
+ .question > summary {padding:16px 0;gap:12px}
+ .faq .dek {margin-bottom:20px}
+ .faq .extended .insight-accordion__body {padding:12px}
+ .faq .ask a {display:block}
+}

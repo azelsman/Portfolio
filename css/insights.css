@@ -6,23 +6,21 @@
   color:var(--ink);
   padding:var(--gap);
 }
-.insights a {color:inherit}
-.insights a:focus-visible {outline:4px solid #a21e65;outline-offset:5px}
+.insights a:where(:not(.cta-button)) {color:inherit}
+.insights a:where(:not(.cta-button)):focus-visible {outline:4px solid #a21e65;outline-offset:5px}
 .insights h1,.insights h2,.insights p {margin:0}
 .insights h1,.insights h2 {font-weight:700;letter-spacing:-.035em;text-wrap:pretty;line-height:1.13}
 .reading img {display:block;width:100%;object-fit:cover;aspect-ratio:2.45;border-bottom:3px solid var(--ink)}
 .topic {font-size:.81rem;text-transform:uppercase;letter-spacing:.105em;line-height:1.4;font-weight:700;background:#ffe76a;padding:4px 9px;color:var(--ink);display:inline-block}
-.invitation a {font-weight:700;font-size:16px;display:flex;gap:12px;align-items:center}
-.invitation span {font-size:1.4em;line-height:1}
 .extended {margin-top:var(--gap)}
 .extended summary h2 {font-size:1.22rem}
 .extended p {margin:0 0 1em;line-height:1.65}
 .extended .insight-accordion__body {padding:clamp(16px,5vw,66px)}
 .invitation {display:flex;align-items:center;justify-content:space-between;gap:20px;background:var(--purple);color:white;padding:var(--gap);margin-top:var(--gap)}
+.invitation .cta-button {flex-shrink:0;max-width:100%}
+.invitation .cta-button:focus-visible {outline-color:white}
 .invitation h2 {font-size:1.65rem;margin-bottom:8px}
 .invitation p {line-height:1.55}
-.invitation a {flex-shrink:0;text-decoration:none}
-.invitation a:hover {text-decoration:underline}
 .back,.by a,.evidence a {font-weight:700;text-underline-offset:4px}
 .reading {display:grid;grid-template-columns:minmax(0,2fr) minmax(250px,1fr);gap:6%;margin:34px auto 52px}
 .reading h1 {font-size:clamp(32px,4vw,49px);margin:16px 0}
@@ -42,7 +40,6 @@
   .reading aside img {display:none}
 }
 @media(max-width:700px){
-  .invitation a {font-size:15px;padding:12px}
   .extended summary h2 {font-size:1rem}
 }
 
@@ -50,8 +47,8 @@
 .faq h1 {font-size:clamp(34px,4vw,46px)}
 .faq .dek,.faq .ask {line-height:1.5;font-size:clamp(16px,1.5vw,18px)}
 .faq .dek {margin:10px 0 28px}
-.faq .ask {margin-top:28px}
-.faq .ask a,.faq .answer a,.faq .dek a {color:#532c79;text-underline-offset:3px;font-weight:600}
+.faq .ask {display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px;margin-top:28px}
+.faq .answer a,.faq .dek a {color:#532c79;text-underline-offset:3px;font-weight:600}
 .questions {border-top:2px solid var(--purple)}
 .question {border-bottom:1px solid #a39a91;scroll-margin-top:16px}
 .question > summary {display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;cursor:pointer;list-style:none}
@@ -70,5 +67,4 @@
  .question > summary {padding:16px 0;gap:12px}
  .faq .dek {margin-bottom:20px}
  .faq .extended .insight-accordion__body {padding:12px}
- .faq .ask a {display:block}
 }
